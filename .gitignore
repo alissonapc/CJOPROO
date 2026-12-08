@@ -1,0 +1,6 @@
+# Executáveis e arquivos gerados
+*.exe
+*.o
+faroleiro
+recorde.txt
+screenshot*.png
