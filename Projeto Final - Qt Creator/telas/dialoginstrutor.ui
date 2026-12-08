@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DialogInstrutor</class>
+ <widget class="QDialog" name="DialogInstrutor">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>420</width><height>260</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Cadastro de instrutor</string>
+  </property>
+  <layout class="QVBoxLayout" name="layoutPrincipal">
+   <item>
+    <layout class="QFormLayout" name="formDados">
+     <item row="0" column="0">
+      <widget class="QLabel" name="labelNome"><property name="text"><string>Nome *</string></property></widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="editNome">
+       <property name="placeholderText"><string>Nome completo</string></property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="labelCpf"><property name="text"><string>CPF *</string></property></widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLineEdit" name="editCpf">
+       <property name="inputMask"><string>000.000.000-00;_</string></property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="labelTelefone"><property name="text"><string>Telefone</string></property></widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QLineEdit" name="editTelefone">
+       <property name="inputMask"><string>(00) 00000-0000;_</string></property>
+      </widget>
+     </item>
+     <item row="3" column="0">
+      <widget class="QLabel" name="labelCref"><property name="text"><string>CREF *</string></property></widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLineEdit" name="editCref">
+       <property name="placeholderText"><string>Ex.: 123456-G/SP</string></property>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QLabel" name="labelEspecialidade"><property name="text"><string>Especialidade</string></property></widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QComboBox" name="comboEspecialidade">
+       <property name="editable"><bool>true</bool></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelObrigatorio">
+     <property name="text"><string>* Campos obrigatórios</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="botoes">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Save</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

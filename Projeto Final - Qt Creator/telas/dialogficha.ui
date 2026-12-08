@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DialogFicha</class>
+ <widget class="QDialog" name="DialogFicha">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>620</width><height>480</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Ficha de treino</string>
+  </property>
+  <layout class="QVBoxLayout" name="layoutPrincipal">
+   <item>
+    <widget class="QLabel" name="labelAluno"/>
+   </item>
+   <item>
+    <layout class="QFormLayout" name="formInstrutor">
+     <item row="0" column="0">
+      <widget class="QLabel" name="labelInstrutor"><property name="text"><string>Instrutor responsável</string></property></widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QComboBox" name="comboInstrutor"/>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="grupoNovo">
+     <property name="title"><string>Adicionar exercício</string></property>
+     <layout class="QHBoxLayout" name="layoutNovo">
+      <item>
+       <widget class="QLineEdit" name="editExercicio">
+        <property name="placeholderText"><string>Nome do exercício</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelSeries"><property name="text"><string>Séries</string></property></widget>
+      </item>
+      <item>
+       <widget class="QSpinBox" name="spinSeries">
+        <property name="minimum"><number>1</number></property>
+        <property name="maximum"><number>10</number></property>
+        <property name="value"><number>3</number></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelRepeticoes"><property name="text"><string>Repetições</string></property></widget>
+      </item>
+      <item>
+       <widget class="QSpinBox" name="spinRepeticoes">
+        <property name="minimum"><number>1</number></property>
+        <property name="maximum"><number>100</number></property>
+        <property name="value"><number>12</number></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnAdicionar">
+        <property name="text"><string>Adicionar</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tabelaExercicios"/>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutRodape">
+     <item>
+      <widget class="QPushButton" name="btnRemover">
+       <property name="text"><string>Remover exercício</string></property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="espaco">
+       <property name="orientation"><enum>Qt::Horizontal</enum></property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QDialogButtonBox" name="botoes">
+       <property name="standardButtons">
+        <set>QDialogButtonBox::Cancel|QDialogButtonBox::Save</set>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

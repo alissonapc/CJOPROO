@@ -1,0 +1,217 @@
+{
+    "proximoId": 11,
+    "instrutores": [
+        {
+            "id": 1,
+            "nome": "Carlos Henrique Ramos",
+            "cpf": "321.654.987-00",
+            "telefone": "(12) 99712-4580",
+            "cref": "045872-G/SP",
+            "especialidade": "Musculação"
+        },
+        {
+            "id": 2,
+            "nome": "Fernanda Alves Rocha",
+            "cpf": "147.258.369-11",
+            "telefone": "(12) 98845-2217",
+            "cref": "061204-G/SP",
+            "especialidade": "Funcional"
+        },
+        {
+            "id": 3,
+            "nome": "Ricardo Nogueira",
+            "cpf": "258.369.147-22",
+            "telefone": "(12) 99630-7712",
+            "cref": "038816-G/SP",
+            "especialidade": "Crossfit"
+        }
+    ],
+    "alunos": [
+        {
+            "id": 4,
+            "nome": "Ana Beatriz Martins",
+            "cpf": "123.456.789-09",
+            "telefone": "(12) 99123-4567",
+            "dataMatricula": "2026-02-03",
+            "plano": "Anual",
+            "valorBase": 120.0,
+            "ficha": {
+                "idInstrutor": 1,
+                "exercicios": [
+                    {
+                        "nome": "Supino reto",
+                        "series": 4,
+                        "repeticoes": 10
+                    },
+                    {
+                        "nome": "Agachamento livre",
+                        "series": 4,
+                        "repeticoes": 12
+                    },
+                    {
+                        "nome": "Puxada frontal",
+                        "series": 3,
+                        "repeticoes": 12
+                    },
+                    {
+                        "nome": "Leg press 45°",
+                        "series": 4,
+                        "repeticoes": 12
+                    },
+                    {
+                        "nome": "Rosca direta",
+                        "series": 3,
+                        "repeticoes": 12
+                    },
+                    {
+                        "nome": "Abdominal supra",
+                        "series": 3,
+                        "repeticoes": 20
+                    }
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "nome": "Bruno Costa Pereira",
+            "cpf": "987.654.321-00",
+            "telefone": "(12) 98877-6655",
+            "dataMatricula": "2026-03-15",
+            "plano": "Mensal",
+            "valorBase": 120.0,
+            "ficha": {
+                "idInstrutor": 2,
+                "exercicios": [
+                    {
+                        "nome": "Burpee",
+                        "series": 4,
+                        "repeticoes": 15
+                    },
+                    {
+                        "nome": "Kettlebell swing",
+                        "series": 4,
+                        "repeticoes": 20
+                    },
+                    {
+                        "nome": "Agachamento com salto",
+                        "series": 3,
+                        "repeticoes": 15
+                    }
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "nome": "Camila Rodrigues Silva",
+            "cpf": "456.789.123-45",
+            "telefone": "(12) 99234-5678",
+            "dataMatricula": "2026-05-20",
+            "plano": "Trimestral",
+            "valorBase": 120.0,
+            "ficha": {
+                "idInstrutor": 1,
+                "exercicios": [
+                    {
+                        "nome": "Supino reto",
+                        "series": 4,
+                        "repeticoes": 10
+                    },
+                    {
+                        "nome": "Agachamento livre",
+                        "series": 4,
+                        "repeticoes": 12
+                    },
+                    {
+                        "nome": "Puxada frontal",
+                        "series": 3,
+                        "repeticoes": 12
+                    },
+                    {
+                        "nome": "Leg press 45°",
+                        "series": 4,
+                        "repeticoes": 12
+                    }
+                ]
+            }
+        },
+        {
+            "id": 7,
+            "nome": "Diego Fernandes Souza",
+            "cpf": "789.123.456-78",
+            "telefone": "(12) 99345-6789",
+            "dataMatricula": "2026-07-08",
+            "plano": "Anual",
+            "valorBase": 120.0,
+            "ficha": {
+                "idInstrutor": 3,
+                "exercicios": [
+                    {
+                        "nome": "Burpee",
+                        "series": 4,
+                        "repeticoes": 15
+                    },
+                    {
+                        "nome": "Kettlebell swing",
+                        "series": 4,
+                        "repeticoes": 20
+                    },
+                    {
+                        "nome": "Agachamento com salto",
+                        "series": 3,
+                        "repeticoes": 15
+                    }
+                ]
+            }
+        },
+        {
+            "id": 8,
+            "nome": "Eduarda Lima Santos",
+            "cpf": "321.987.654-32",
+            "telefone": "(12) 99456-7890",
+            "dataMatricula": "2026-09-12",
+            "plano": "Mensal",
+            "valorBase": 120.0,
+            "ficha": {
+                "idInstrutor": -1,
+                "exercicios": []
+            }
+        },
+        {
+            "id": 9,
+            "nome": "Gabriel Oliveira Nunes",
+            "cpf": "654.321.987-65",
+            "telefone": "(12) 99567-8901",
+            "dataMatricula": "2026-10-01",
+            "plano": "Trimestral",
+            "valorBase": 120.0,
+            "ficha": {
+                "idInstrutor": 2,
+                "exercicios": [
+                    {
+                        "nome": "Burpee",
+                        "series": 4,
+                        "repeticoes": 15
+                    },
+                    {
+                        "nome": "Kettlebell swing",
+                        "series": 4,
+                        "repeticoes": 20
+                    }
+                ]
+            }
+        },
+        {
+            "id": 10,
+            "nome": "Larissa Mendes Prado",
+            "cpf": "852.741.963-10",
+            "telefone": "(12) 99678-9012",
+            "dataMatricula": "2026-11-05",
+            "plano": "Mensal",
+            "valorBase": 120.0,
+            "ficha": {
+                "idInstrutor": -1,
+                "exercicios": []
+            }
+        }
+    ]
+}

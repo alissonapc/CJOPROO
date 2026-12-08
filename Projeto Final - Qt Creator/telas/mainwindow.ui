@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>960</width><height>600</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gestão de Academia</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="layoutCentral">
+    <item>
+     <widget class="QLabel" name="labelTitulo">
+      <property name="text">
+       <string>Gestão de Academia</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <!-- ===================== ABA ALUNOS ===================== -->
+      <widget class="QWidget" name="tabAlunos">
+       <attribute name="title">
+        <string>Alunos</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="layoutAlunos">
+        <item>
+         <layout class="QHBoxLayout" name="layoutBuscaAluno">
+          <item>
+           <widget class="QLabel" name="labelBuscaAluno">
+            <property name="text"><string>Buscar por nome:</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLineEdit" name="editBuscaAluno">
+            <property name="placeholderText"><string>Digite parte do nome do aluno</string></property>
+            <property name="clearButtonEnabled"><bool>true</bool></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabelaAlunos"/>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="layoutBotoesAluno">
+          <item>
+           <widget class="QPushButton" name="btnNovoAluno">
+            <property name="text"><string>Novo aluno</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnEditarAluno">
+            <property name="text"><string>Editar</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnExcluirAluno">
+            <property name="text"><string>Excluir</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnFichaAluno">
+            <property name="text"><string>Ficha de treino</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="espacoAlunos">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <!-- =================== ABA INSTRUTORES =================== -->
+      <widget class="QWidget" name="tabInstrutores">
+       <attribute name="title">
+        <string>Instrutores</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="layoutInstrutores">
+        <item>
+         <layout class="QHBoxLayout" name="layoutBuscaInstrutor">
+          <item>
+           <widget class="QLabel" name="labelBuscaInstrutor">
+            <property name="text"><string>Buscar por nome:</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLineEdit" name="editBuscaInstrutor">
+            <property name="placeholderText"><string>Digite parte do nome do instrutor</string></property>
+            <property name="clearButtonEnabled"><bool>true</bool></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabelaInstrutores"/>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="layoutBotoesInstrutor">
+          <item>
+           <widget class="QPushButton" name="btnNovoInstrutor">
+            <property name="text"><string>Novo instrutor</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnEditarInstrutor">
+            <property name="text"><string>Editar</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnExcluirInstrutor">
+            <property name="text"><string>Excluir</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="espacoInstrutores">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <!-- ===================== ABA PLANOS ===================== -->
+      <widget class="QWidget" name="tabPlanos">
+       <attribute name="title">
+        <string>Planos</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="layoutPlanos">
+        <item>
+         <widget class="QLabel" name="labelPlanosInfo">
+          <property name="wordWrap"><bool>true</bool></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabelaPlanos"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelFaturamento"/>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

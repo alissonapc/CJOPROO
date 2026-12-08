@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DialogAluno</class>
+ <widget class="QDialog" name="DialogAluno">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>440</width><height>330</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Cadastro de aluno</string>
+  </property>
+  <layout class="QVBoxLayout" name="layoutPrincipal">
+   <item>
+    <widget class="QGroupBox" name="grupoDados">
+     <property name="title"><string>Dados pessoais</string></property>
+     <layout class="QFormLayout" name="formDados">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelNome"><property name="text"><string>Nome *</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="editNome">
+        <property name="placeholderText"><string>Nome completo</string></property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelCpf"><property name="text"><string>CPF *</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="editCpf">
+        <property name="inputMask"><string>000.000.000-00;_</string></property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelTelefone"><property name="text"><string>Telefone</string></property></widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QLineEdit" name="editTelefone">
+        <property name="inputMask"><string>(00) 00000-0000;_</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="grupoMatricula">
+     <property name="title"><string>Matrícula</string></property>
+     <layout class="QFormLayout" name="formMatricula">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelData"><property name="text"><string>Data de matrícula</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QDateEdit" name="editData">
+        <property name="calendarPopup"><bool>true</bool></property>
+        <property name="displayFormat"><string>dd/MM/yyyy</string></property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelPlano"><property name="text"><string>Plano</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="comboPlano"/>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelValorTitulo"><property name="text"><string>Valor a pagar</string></property></widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QLabel" name="labelValor"><property name="text"><string>R$ 0,00</string></property></widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelObrigatorio">
+     <property name="text"><string>* Campos obrigatórios</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="botoes">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Save</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
